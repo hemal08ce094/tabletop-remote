@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Computer 1.2 press kit</title>
+<meta name="description" content="Tiny Computer, Remote Desktop, version 1.2: touch screen on iPad and iPhone Duo, Apple Watch remote, Mac setup page. Screens, facts and dates.">
+<style>
+  :root { --bg:#fff; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5ea; --accent:#a8420e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#ff8f5e; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 -apple-system, "SF Pro Text", system-ui, sans-serif; padding:32px 16px 64px; }
+  main { max-width:960px; margin:0 auto; }
+  header { display:flex; gap:20px; align-items:center; margin-bottom:28px; }
+  header img { width:96px; height:96px; border-radius:22px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:36px 0 12px; }
+  p, li { max-width:70ch; }
+  .muted { color:var(--muted); }
+  dl { display:grid; grid-template-columns:max-content 1fr; gap:6px 18px; margin:0; }
+  dt { color:var(--muted); }
+  .shots { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:14px; align-items:start; }
+  .watch { grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); }
+  figure { margin:0; }
+  figure img { width:100%; height:auto; border:1px solid var(--line); border-radius:12px; display:block; }
+  figcaption { font-size:13px; color:var(--muted); margin-top:6px; }
+  a { color:var(--accent); }
+  ul { padding-left:20px; }
+  footer { margin-top:48px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/icon-1024.png" alt="Tiny Computer app icon">
+    <div>
+      <h1>Tiny Computer, Remote Desktop</h1>
+      <p class="muted">Version 1.2 (build 10) · formerly Tabletop · <a href="https://apps.apple.com/app/id6833242386">App Store</a> · updated 30 November 2026</p>
+    </div>
+  </header>
+
+  <h2>What is new in 1.2</h2>
+  <p><strong>Touch screen.</strong> On iPad, and on iPhone Duo opened flat, the Mac's screen fills the display. A tap clicks, a one-finger drag drags, two fingers scroll, a long press right-clicks, a pinch zooms from 1x to 5x, and a two-finger double tap or Fit to Screen resets the view. One 52 pt round button holds Keyboard, Fit to Screen, Picture in Picture, Use Trackpad and Keys, Screen Style, Controls and Disconnect. It hides after 4 seconds, except when VoiceOver or Switch Control is on.</p>
+  <p><strong>Apple Watch remote.</strong> A Watch app drives the Mac session that is open on the iPhone. Trackpad: drag moves the pointer, tap clicks, the Digital Crown scrolls. Presenter Keys: Left, Right, Space, Esc and Return, with a haptic on every press. The Watch sends everything through the iPhone with WatchConnectivity, so Remote Desk must be open on the iPhone and the iPhone must be in reach. The Watch says so when it is not.</p>
+  <p><strong>Mac setup page.</strong> One page explains how to turn on Screen Sharing on the Mac, who can sign in, and that the Mac and the device share a Wi-Fi network. It shows on the first visit and again from the connect screen, the error alert and Settings.</p>
+  <p><strong>Also.</strong> The app is renamed from Tabletop Remote to Tiny Computer. It ships in 26 languages; the non-English text is machine translated and has not been checked by native speakers. The update also fixes the password prompt, the Live Activity start, hardware keyboard punctuation and F1 to F12, and the Local Network denied state.</p>
+
+  <h2>Facts</h2>
+  <dl>
+    <dt>Version</dt><dd>1.2 (build 10), in App Review since 30 November 2026</dd>
+    <dt>Platforms</dt><dd>iPhone and iPad (iOS 17 or later), iPhone Duo, Apple Watch (watchOS 10 or later, companion to the iPhone app)</dd>
+    <dt>Price</dt><dd>Free, no ads, no account</dd>
+    <dt>Privacy</dt><dd>The picture and the typing travel between the device and the Mac over the local network. No relay server.</dd>
+    <dt>Accessibility</dt><dd>The touch layout's control stays visible under VoiceOver and Switch Control. The Watch screens have a large text layout.</dd>
+    <dt>Windows</dt><dd>26 December 2026 to 10 January 2027 (touch screen); 4 to 17 January 2027 (Apple Watch remote)</dd>
+    <dt>Developer</dt><dd>Hemal Modi, one developer in Dubai</dd>
+  </dl>
+
+  <h2>Touch screen</h2>
+  <div class="shots">
+    <figure><img src="img/ipad-touch.png" alt="iPad showing a Mac desktop across the full width, with one round control button at the bottom right"><figcaption>iPad: the Mac fills the display, one control button</figcaption></figure>
+    <figure><img src="img/duo-flat-touch.png" alt="iPhone Duo opened flat showing the same Mac desktop across both displays"><figcaption>iPhone Duo opened flat</figcaption></figure>
+    <figure><img src="img/ipad-setup.png" alt="The Mac setup page on iPad"><figcaption>Mac setup page on iPad</figcaption></figure>
+  </div>
+
+  <h2>Apple Watch</h2>
+  <p class="muted">Captured on an Apple Watch Series 11 simulator. A connected session driven from a real Watch has not been tested yet.</p>
+  <div class="shots watch">
+    <figure><img src="img/watch-session.png" alt="Watch screen: Connected to Studio, buttons for Presenter Keys, Trackpad and Disconnect"><figcaption>Session screen</figcaption></figure>
+    <figure><img src="img/watch-keys.png" alt="Watch screen with Left and Right arrow keys, Space, Esc and Return"><figcaption>Presenter Keys</figcaption></figure>
+    <figure><img src="img/watch-crown.png" alt="Watch trackpad screen: drag to move, tap to click, turn the Crown to scroll"><figcaption>Trackpad and Crown scroll</figcaption></figure>
+    <figure><img src="img/watch-unreachable.png" alt="Watch screen: iPhone out of reach, keep your iPhone nearby with Bluetooth on"><figcaption>When the iPhone is out of reach</figcaption></figure>
+  </div>
+
+  <h2>Hooks</h2>
+  <ul>
+    <li>CES 2027, 6 to 9 January 2027, Las Vegas: <a href="https://www.cta.tech/events/ces-2027/">Consumer Technology Association</a></li>
+    <li>Apple's own Keynote remote runs through the iPhone for Apple Watch: <a href="https://support.apple.com/guide/keynote-iphone/use-a-remote-tan9e9970a4/ios">Apple Support</a></li>
+  </ul>
+
+  <h2>Assets</h2>
+  <ul>
+    <li><a href="img/icon-1024.png">Icon, 1024 px PNG</a></li>
+  </ul>
+  <p class="muted">Earlier press kit for versions 1.0 to 1.1: <a href="../">press</a>.</p>
+
+  <footer>Contact: through the <a href="../../support/">support page</a> · <a href="../../">Support and privacy</a></footer>
+</main>
+</body>
+</html>
